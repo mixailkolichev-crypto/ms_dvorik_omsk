@@ -1,0 +1,6 @@
+{
+  "name": "Мистер Дворик",
+  "description": "Официальный сайт ветеринарной клиники и зоогостиницы «Мистер Дворик» в Омске. Заботливый уход, честные цены и профессиональное лечение животных.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
